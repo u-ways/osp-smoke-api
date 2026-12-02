@@ -23,12 +23,6 @@ Every service generated from this template provides:
   promoted by tag;
 - one command surface (`just`) and a CI pipeline that calls a shared security workflow.
 
-<!-- >>> template-only -->
-Template maintainers keep this baseline working in generated repositories: the `Template Bootstrap`
-check bootstraps a copy on every pull request and runs `just check` and `just build-image test-image`
-on it.
-<!-- <<< template-only -->
-
 ## Reasons
 
 | Option | Why not chosen |

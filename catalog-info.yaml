@@ -1,9 +1,9 @@
 apiVersion: backstage.io/v1alpha1
 kind: Component
 metadata:
-  name: fastapi-app-template
+  name: osp-smoke-api
   annotations:
-    github.com/project-slug: u-ways/fastapi-app-template
+    github.com/project-slug: u-ways/osp-smoke-api
   tags: [python, fastapi]
 spec:
   type: service

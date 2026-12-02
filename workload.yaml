@@ -3,7 +3,7 @@
 # the platform adds the image, placement, OIDC_ISSUER, OIDC_JWKS_URL and overrides.
 apiVersion: openchoreo.dev/v1alpha1
 metadata:
-  name: fastapi-app-template
+  name: osp-smoke-api
 endpoints:
   - name: http
     displayName: HTTP API
@@ -19,4 +19,4 @@ configurations:
     - name: METRICS_ENABLED
       value: "true"
     - name: OIDC_AUDIENCE
-      value: fastapi-app-template
+      value: osp-smoke-api

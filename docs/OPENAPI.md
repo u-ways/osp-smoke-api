@@ -33,8 +33,8 @@ just check-openapi    # fail with a diff when the committed document is out of d
 On every push to `main`, CI runs `just build-docs`, which writes a static [ReDoc](https://redocly.com/redoc)
 page and a copy of the committed document to `build/site/`, and deploys it to GitHub Pages:
 
-- <https://u-ways.github.io/fastapi-app-template/>
-- <https://u-ways.github.io/fastapi-app-template/openapi.json>
+- <https://u-ways.github.io/osp-smoke-api/>
+- <https://u-ways.github.io/osp-smoke-api/openapi.json>
 
 ```sh
 just build-docs   # build the same site locally into build/site/

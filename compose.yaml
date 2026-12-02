@@ -1,10 +1,10 @@
 # Local stack: the app image, a stub OpenID Connect provider and an OpenTelemetry dashboard.
 # Every port binds to 127.0.0.1 only, and every host port can be overridden (see docs/IMAGE.md).
-name: fastapi-app-template
+name: osp-smoke-api
 
 services:
   app:
-    image: ${IMAGE_ID:-fastapi-app-template:DEV-SNAPSHOT}
+    image: ${IMAGE_ID:-osp-smoke-api:DEV-SNAPSHOT}
     restart: unless-stopped
     read_only: true
     cap_drop: [ALL]
@@ -14,7 +14,7 @@ services:
       # Tokens minted from the host carry the host-side issuer; keys are fetched over the compose network.
       OIDC_ISSUER: http://127.0.0.1:${OIDC_PORT:-8085}/default
       OIDC_JWKS_URL: http://oidc:8080/default/jwks
-      OIDC_AUDIENCE: fastapi-app-template
+      OIDC_AUDIENCE: osp-smoke-api
       OTEL_EXPORTER_OTLP_ENDPOINT: http://dashboard:18890
     ports:
       - "127.0.0.1:${APP_PORT:-8080}:8080"

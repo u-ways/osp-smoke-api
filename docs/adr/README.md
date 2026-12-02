@@ -17,19 +17,6 @@
 | [009](009-kustomize-base-with-canary-component.md) | Deploy with a kustomize base and an opt-in canary component | Accepted |
 | [010](010-coverage-evidence-as-commit-status.md) | Publish coverage evidence as a commit status keyed by the full SHA | Accepted |
 
-<!-- >>> template-only -->
-Template-only ADRs:
-
-| ADR | Decision | Status |
-|---|---|---|
-| [006](006-bootstrap-generated-repositories-with-a-first-run-workflow.md) | Bootstrap generated repositories with a first-run workflow | Accepted |
-| [007](007-start-on-a-fresh-history.md) | Start the rebuild on a fresh history | Accepted |
-
-> [!NOTE]
-> ADRs 006 and 007 concern the template itself and are removed by the bootstrap. Generated
-> repositories keep the gap in the numbering, so their own ADRs never collide with the template's.
-<!-- <<< template-only -->
-
 ## Writing an ADR
 
 - Copy the shape of an existing ADR into `docs/adr/NNN-kebab-title.md`, with the next free number.

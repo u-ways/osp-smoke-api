@@ -331,7 +331,7 @@ wheels = [
 ]
 
 [[package]]
-name = "fastapi-app-template"
+name = "osp-smoke-api"
 version = "0.0.0"
 source = { editable = "." }
 dependencies = [

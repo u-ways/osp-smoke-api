@@ -3,20 +3,20 @@
 apiVersion: argoproj.io/v1alpha1
 kind: Rollout
 metadata:
-  name: fastapi-app-template
+  name: osp-smoke-api
   labels:
-    app.kubernetes.io/name: fastapi-app-template
+    app.kubernetes.io/name: osp-smoke-api
 spec:
   replicas: 4
   revisionHistoryLimit: 3
   # Explicit: kustomize's label transformer does not know a Rollout's selector.
   selector:
     matchLabels:
-      app.kubernetes.io/name: fastapi-app-template
+      app.kubernetes.io/name: osp-smoke-api
   workloadRef:
     apiVersion: apps/v1
     kind: Deployment
-    name: fastapi-app-template
+    name: osp-smoke-api
     scaleDown: never
   strategy:
     canary:

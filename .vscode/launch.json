@@ -2,7 +2,7 @@
   "version": "0.2.0",
   "configurations": [
     {
-      "name": "fastapi-app-template: run-app",
+      "name": "osp-smoke-api: run-app",
       "type": "debugpy",
       "request": "launch",
       "module": "uvicorn",

@@ -6,14 +6,6 @@
 - [Private repositories](#private-repositories)
 - [Removing the greetings demo](#removing-the-greetings-demo)
 
-<!-- >>> template-only -->
-> [!NOTE]
-> You are reading this in the template itself. Create a service with **Use this template** or
-> `gh repo create <owner>/<name> --template u-ways/fastapi-app-template --public`; the `Bootstrap`
-> workflow then runs on the new repository's first push. To try it locally on a clone instead, run
-> `just bootstrap-template name=<name> owner=<owner> description="<one line>"` before the first push.
-<!-- <<< template-only -->
-
 ## What the bootstrap does
 
 On the first push to a repository created from the template, the `Bootstrap` workflow runs

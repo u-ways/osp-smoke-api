@@ -98,15 +98,6 @@ the table and the justfile disagree. Parameters reach the shell only as `{{quote
 | `report-coverage *args` | platform | writes `build/reports/coverage-record.json` for a commit (`sha=`, default `HEAD`) and prints `recorded=true` |
 | `set-owner *args` | platform | sets the owning team in `catalog-info.yaml` and the owners of the `*` rule in `.github/CODEOWNERS` (`team=`, `owners=`) |
 
-<!-- >>> template-only -->
-Template-only recipes, removed by the bootstrap:
-
-| Recipe | Group | What it does |
-|---|---|---|
-| `bootstrap-template *args` | template | bootstraps the working tree in place (`name=`, `owner=`, `description=`, `code-owner=`, `dry-run=true`) |
-
-<!-- <<< template-only -->
-
 ## Git hooks
 
 `just setup` enables `.githooks/` through `core.hooksPath`:

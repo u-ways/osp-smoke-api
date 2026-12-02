@@ -17,7 +17,7 @@ List settings are plain comma-separated values, for example `AUTH_ALGORITHMS=RS2
 
 | Variable | Default | Notes |
 |---|---|---|
-| `APP_NAME` | `fastapi-app-template` (the distribution name) | `service.name`, the OpenAPI title and `/health` |
+| `APP_NAME` | `osp-smoke-api` (the distribution name) | `service.name`, the OpenAPI title and `/health` |
 | `APP_DESCRIPTION` | the distribution's `Summary` metadata | the OpenAPI description |
 | `BUILD_VERSION` | `DEV-SNAPSHOT` | set by the image; reported by `/health` and `app_build_info` |
 | `BUILD_SHA` | `unknown` | set by the image; the full git SHA |

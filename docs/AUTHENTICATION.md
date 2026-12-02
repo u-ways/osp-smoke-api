@@ -52,7 +52,7 @@ just build-image deploy-app                                                     
 curl -H "Authorization: Bearer $(just mint-token)" http://127.0.0.1:8080/greetings/ada  # call a protected route
 ```
 
-`just mint-token` requests a client-credentials token (`client_id=local-dev`, `scope=fastapi-app-template`)
+`just mint-token` requests a client-credentials token (`client_id=local-dev`, `scope=osp-smoke-api`)
 and prints only the access token. The stub puts the scope into `aud` and the client id into `sub`.
 
 > [!WARNING]

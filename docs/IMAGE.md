@@ -66,8 +66,8 @@ moving version tag. The repository path is lower-cased (`Example-Org/My-Service`
 
 ```sh
 just build-image
-docker image inspect fastapi-app-template:DEV-SNAPSHOT --format '{{.Config.User}}'          # 65534:65534
-docker image inspect fastapi-app-template:DEV-SNAPSHOT --format '{{json .Config.Labels}}'   # the seven OCI labels
+docker image inspect osp-smoke-api:DEV-SNAPSHOT --format '{{.Config.User}}'          # 65534:65534
+docker image inspect osp-smoke-api:DEV-SNAPSHOT --format '{{json .Config.Labels}}'   # the seven OCI labels
 git rev-parse HEAD                                                                          # equals the revision label
 just test-image                                                                             # the full image test suite
 ```

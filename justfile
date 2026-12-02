@@ -4,7 +4,7 @@
 
 set shell := ["bash", "-euo", "pipefail", "-c"]
 
-app_name := "fastapi-app-template"
+app_name := "osp-smoke-api"
 version := env("VERSION", "DEV-SNAPSHOT")
 # Registry paths must be lower case; the default tag keeps the version as written (DEV-SNAPSHOT).
 image_id := if env("IMAGE_ID", "") == "" { lowercase(app_name) + ":" + version } else { lowercase(env("IMAGE_ID")) }
@@ -377,10 +377,3 @@ report-coverage *args:
 publish-coverage:
     python3 -I scripts/platform_integration/coverage_status.py publish
 
-# >>> template-only
-# Bootstrap this template in place: just bootstrap-template name=<repo> owner=<owner> description=<text> code-owner=<login>.
-[group('template')]
-[positional-arguments]
-bootstrap-template *args:
-    uv run --no-project python scripts/bootstrap.py "$@"
-# <<< template-only

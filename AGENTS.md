@@ -4,19 +4,9 @@ Guidance for people and coding agents working in this repository.
 
 ## Purpose
 
-fastapi-app-template is a Python FastAPI service with a health contract, JWT bearer authentication,
+osp-smoke-api is a Python FastAPI service with a health contract, JWT bearer authentication,
 OpenTelemetry, Prometheus metrics, wide-event logs and a hardened container image. Everything runs
 through `just`; CI only calls recipes.
-
-<!-- >>> template-only -->
-This is also a GitHub template repository. `.github/template/bootstrap.json` and
-`scripts/bootstrap.py` turn a repository created from it into a correctly named project on its first
-push (`.github/workflows/BOOTSTRAP.yml`), and `Template Bootstrap` proves that on every pull request.
-When you add a file that names the template, add it to the manifest's `replace_in` list, or the
-leftover scan fails. Template-only text sits between `template-only` markers like this paragraph and
-is removed by the bootstrap. The template's specifications and change proposals live in `openspec/`,
-which the bootstrap also removes.
-<!-- <<< template-only -->
 
 ## Inventory
 

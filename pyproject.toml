@@ -1,8 +1,8 @@
 [project]
-name = "fastapi-app-template"
+name = "osp-smoke-api"
 # The service version lives only in .project-version. Nothing reads this field, so it stays fixed.
 version = "0.0.0"
-description = "A production-ready FastAPI service with health checks, JWT authentication, telemetry and a hardened container image"
+description = "Smoke-test app for the oss-platform osp CLI"
 requires-python = ">=3.15,<3.16"
 license = "MIT"
 dependencies = [
@@ -21,7 +21,7 @@ dependencies = [
 ]
 
 [project.urls]
-Repository = "https://github.com/u-ways/fastapi-app-template"
+Repository = "https://github.com/u-ways/osp-smoke-api"
 
 [dependency-groups]
 dev = [

@@ -86,7 +86,7 @@ collector collectors are included as well.
 
 ```yaml
 groups:
-  - name: fastapi-app-template
+  - name: osp-smoke-api
     rules:
       - alert: HighServerErrorRate
         expr: |
