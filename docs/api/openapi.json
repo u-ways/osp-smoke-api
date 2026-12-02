@@ -206,7 +206,7 @@
   "info": {
     "description": "Smoke-test app for the oss-platform osp CLI",
     "title": "osp-smoke-api",
-    "version": "0.1.1"
+    "version": "0.1.2"
   },
   "openapi": "3.1.0",
   "paths": {
